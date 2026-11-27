@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'mobile_image_cropper.dart' as mobile_impl;
 import 'builtin_cropper.dart';
 import '../core/models.dart'

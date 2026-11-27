@@ -1,3 +1,27 @@
+## 3.0.0 — 2026-11-27
+
+Moves to Flutter's standalone design packages. The Dart API is unchanged.
+
+**Breaking:**
+
+- Uses [`material_ui`](https://pub.dev/packages/material_ui) and
+  [`cupertino_ui`](https://pub.dev/packages/cupertino_ui) instead of
+  `package:flutter/material.dart` and `package:flutter/cupertino.dart`, which
+  are deprecated as of Flutter 3.50. Your app must use the same packages for
+  the source sheet, crop editor, limited-access sheet and permission dialogs
+  to find their theme and localizations; see Flutter's
+  [migration guide](https://docs.flutter.dev/release/breaking-changes/material-ui-and-cupertino-ui).
+  Apps that have not migrated yet should stay on 2.x.
+- Requires **Flutter 3.44 / Dart 3.12**, the minimum for `material_ui` and
+  `cupertino_ui` (previously Flutter 3.38.1 / Dart 3.10).
+
+Changes:
+
+- `smart_permission` raised to `^2.0.0`, which uses the same design packages.
+- `image_cropper` constraint widened to `>=12.2.1 <15.0.0` (14.x supported;
+  13.x and 14.x need Flutter 3.47, older Flutter versions resolve to 12.x).
+- The example app uses `material_ui`.
+
 ## 2.0.0 — 2026-10-26
 
 New pickers, an adaptive source sheet, validation, cropping on every

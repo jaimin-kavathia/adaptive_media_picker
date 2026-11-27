@@ -5,7 +5,7 @@ import 'package:adaptive_media_picker/adaptive_media_picker.dart';
 import 'package:adaptive_media_picker/src/core/mime.dart';
 import 'package:adaptive_media_picker/src/platform/builtin_cropper.dart';
 import 'package:adaptive_media_picker/src/ui/crop_page.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 // 1x1 transparent PNG.

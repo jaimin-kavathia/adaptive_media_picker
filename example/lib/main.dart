@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:adaptive_media_picker/adaptive_media_picker.dart';
 
 // This example demonstrates common usage patterns for AdaptiveMediaPicker:

@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:image_cropper/image_cropper.dart';
 import '../core/models.dart'
     show CropAspectRatioOption, CropShape, PickerLabels;

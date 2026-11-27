@@ -45,6 +45,8 @@ flutter pub add adaptive_media_picker
 import 'package:adaptive_media_picker/adaptive_media_picker.dart';
 ```
 
+Requires Flutter 3.44 / Dart 3.12 or newer, and an app built on [`material_ui`](https://pub.dev/packages/material_ui) (see [Upgrading to 3.0](#upgrading-to-30)).
+
 Then follow the short [platform setup](#platform-setup) for the features you use.
 
 ## Quick start
@@ -373,6 +375,20 @@ Every pick method takes `context`, `options` (`PickOptions`) and an optional `so
 `PickError` — `canceled`, `cropCanceled`, `permissionDenied`, `fileTooLarge`, `unsupportedType`, `io`, `unknown`.
 
 ---
+
+## Upgrading to 3.0
+
+The Dart API is unchanged. 3.0 moves the built-in UI to Flutter's standalone design packages, because `package:flutter/material.dart` and `package:flutter/cupertino.dart` are deprecated as of Flutter 3.50:
+
+- Your app needs Flutter 3.44 / Dart 3.12 or newer.
+- Your app must import `package:material_ui/material_ui.dart` (and `package:cupertino_ui/cupertino_ui.dart` if you use Cupertino widgets) instead of the `package:flutter/...` libraries, so the source sheet, crop editor and dialogs find your theme and localizations. Migrate with:
+
+  ```bash
+  dart fix --apply --code=migrate_design_widgets
+  ```
+
+  See Flutter's [migration guide](https://docs.flutter.dev/release/breaking-changes/material-ui-and-cupertino-ui) for details.
+- Not ready to migrate? Stay on `adaptive_media_picker: ^2.0.0`.
 
 ## Upgrading to 2.0
 

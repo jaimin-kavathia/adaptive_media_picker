@@ -5,7 +5,8 @@ publish_to: "none" # This package is not intended to be published.
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.9.2
+  sdk: ^3.12.0
+  flutter: ">=3.44.0"
 
 dependencies:
   flutter:
@@ -13,6 +14,7 @@ dependencies:
   adaptive_media_picker:
     path: ../
   cupertino_icons: ^1.0.8
+  material_ui: ^1.0.0
 
 dev_dependencies:
   flutter_test:
